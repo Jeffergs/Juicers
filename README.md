@@ -221,11 +221,6 @@ A proposta é apoiar a organização e a conscientização sobre informações r
 ### Integração Contínua (CI)
 &nbsp; <img src="https://github.com/user-attachments/assets/a832d40a-70f0-405c-8630-adb626867d28" width="20" height="20" alt="github-actions" /> &nbsp; <a href="https://github.com/features/actions?locale=pt-br" target="_blank" rel="noopener noreferrer">GitHub Actions</a> - Automação de verificações por meio de workflow de integração contínua.
 
-
-  -----------------------------------------------------------------------
-
-------------------------------------------------------------------------
-
 ⬆️ [Voltar ao índice](#indice)
 
 <a id="fluxo-de-navegação"></a>
