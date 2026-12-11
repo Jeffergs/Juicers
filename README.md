@@ -35,6 +35,7 @@
 17. [👥 Equipe](#equipe)
 18. [📚 Referências](#referências)
 
+---
 
 <a id="contexto-do-desafio"></a>
 ## 📝 Contexto do desafio
@@ -43,6 +44,8 @@ O **Juicers** foi desenvolvido como projeto acadêmico da FIAP, no contexto de u
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="objetivo-do-projeto"></a>
 ## 🎯 Objetivo do projeto
 
@@ -50,6 +53,8 @@ Desenvolver uma aplicação web que reúna informações relevantes para o acomp
 A plataforma foi concebida como ferramenta de apoio à organização e à compreensão de dados, sem substituir o acompanhamento de profissionais de saúde.
 
 ⬆️ [Voltar ao índice](#indice)
+
+---
 
 <a id="sobre-o-juicers"></a>
 ## 🌍 Sobre o Juicers
@@ -69,6 +74,8 @@ A proposta combina:
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="problema"></a>
 ## 🚨 Problema
 
@@ -77,6 +84,8 @@ Quando resultados de exames ficam dispersos, torna-se mais difícil visualizar t
 O Juicers busca tornar esses dados mais acessíveis e compreensíveis por meio de uma experiência digital centralizada.
 
 ⬆️ [Voltar ao índice](#indice)
+
+---
 
 <a id="solução-proposta"></a>
 ## 💡 Solução proposta
@@ -94,6 +103,8 @@ O Juicers reúne dados de conta, informações de saúde e exames em uma platafo
 A aplicação também oferece importação de exames em PDF, desde que os arquivos atendam aos critérios de validação implementados.
 
 ⬆️ [Voltar ao índice](#indice)
+
+---
 
 <a id="funcionalidades"></a>
 ## 🧩 Funcionalidades
@@ -145,6 +156,8 @@ PDFs digitalizados sem texto extraível não são aceitos pelo fluxo de importa�
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="impacto-e-responsabilidade"></a>
 ## 📈 Impacto e responsabilidade
 
@@ -165,6 +178,8 @@ A proposta é apoiar a organização e a conscientização sobre informações r
 > médica ou avaliação clínica individual.
 
 ⬆️ [Voltar ao índice](#indice)
+
+---
 
 <a id="tecnologias-utilizadas"></a>
 ## 💻 Tecnologias utilizadas
@@ -223,6 +238,8 @@ A proposta é apoiar a organização e a conscientização sobre informações r
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="fluxo-de-navegação"></a>
 ## 🗺️ Fluxo de navegação
 
@@ -249,6 +266,8 @@ A proposta é apoiar a organização e a conscientização sobre informações r
 Os componentes de acessibilidade são montados globalmente no `App.jsx` e ficam disponíveis nas rotas da aplicação.
 
 ⬆️ [Voltar ao índice](#indice)
+
+---
 
 <a id="arquitetura-do-projeto"></a>
 ## 📂 Arquitetura do projeto
@@ -288,6 +307,8 @@ O backend fica na pasta `backend/`. A aplicação também publica a API por meio
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="segurança-e-persistência"></a>
 ## 🔐 Segurança e persistência
 
@@ -306,6 +327,8 @@ Outros cuidados implementados:
 A aplicação requer configuração segura das variáveis de ambiente. Em produção, utilize HTTPS e mantenha segredos exclusivamente no backend.
 
 ⬆️ [Voltar ao índice](#indice)
+
+---
 
 <a id="como-executar-localmente"></a>
 ## 🚀 Como executar localmente
@@ -371,6 +394,8 @@ O Vite encaminha as requisições de `/api` para o backend local, conforme a con
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="configuração-do-ambiente"></a>
 ## ⚙️Configuração do ambiente
 
@@ -418,6 +443,8 @@ Depois de adicionar ou alterar variáveis de ambiente, faça um novo deploy.
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="verificações-e-testes"></a>
 ## 🧪 Verificações e testes
 
@@ -439,6 +466,8 @@ npm run build
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="integração-com-o-cfm"></a>
 ## 🩺 Integração com o CFM
 
@@ -454,6 +483,8 @@ A integração oficial exige que a própria pessoa jurídica usuária solicite a
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="limitações-e-cuidados"></a>
 ## ⚠️ Limitações e cuidados
 
@@ -465,37 +496,65 @@ A integração oficial exige que a própria pessoa jurídica usuária solicite a
 
 ⬆️ [Voltar ao índice](#indice)
 
+---
+
 <a id="equipe"></a>
 ## 👥 Equipe
 
-  -----------------------------------------------------------------------
-  Integrante                          Contribuição
-  ----------------------------------- -----------------------------------
-  **Jefferson Gomes**                 Pesquisa científica, validação de
-                                      referências laboratoriais e
-                                      organização dos dados de saúde.
-                                      Também colaborou no frontend, com
-                                      destaque para a página de
-                                      referências científicas.
+<div align="center">
 
-  **Natália Lugão**                   Frontend e UI/UX, com foco na
-                                      construção visual e na experiência
-                                      do usuário.
+| [<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/eee2b54b-385c-4ae4-b63c-3ef608634e6b" />](https://github.com/Jeffergs) | [<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/7ca56d82-e940-4076-8689-80b23b0bde23" />](https://github.com/andrefxm) | [<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/389d55a5-42f3-4731-a9f8-882c6425b416" />](https://github.com/nalugao) | [<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/f99c1d0e-ee43-4ec6-a505-23f4ae5ea91a" />](https://github.com/GabrielSiSo) | [<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/49ebc889-5dde-4ddb-ac3f-7e80dc3da88f" />](https://github.com/Sophia-Coelho) | 
+|:---:|:---:|:---:|:---:|:---:|
+| [![Jefferson Gomes](https://img.shields.io/badge/Jefferson_Gomes-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jeffergs) | [![André Melo](https://img.shields.io/badge/André_Melo-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andrefxm) | [![Natália Lugão](https://img.shields.io/badge/Natália_Lugão-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nalugao) | [![Gabriel Soares](https://img.shields.io/badge/Gabriel_Soares-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GabrielSiSo) | [![Sophia Coelho](https://img.shields.io/badge/Sophia_Coelho-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sophia-Coelho)  
+[![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jefferson-g-silva/) | [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9-melo-44b333a5/) | [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/natalia-lugao/) | [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-soares-1a63712bb/) | [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sophia-heringer/) |
+</div>
 
-  **Sophia Coelho**                   Desenvolvimento de gráficos
-                                      interativos e visualização de dados
-                                      de saúde.
+  ### 📋Contribuição de cada membro
 
-  **Gabriel Soares**                  Análises de risco, cálculos e
-                                      regras de processamento dos dados
-                                      de saúde.
+<div>
+👨‍💻André Melo <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Desenvolvimento criativo do projeto <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Criação do vídeo pitch <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Apresentação da proposta.
+</div>
 
-  **André Melo**                      Processo criativo, construção do
-                                      pitch e apresentação da proposta.
-  -----------------------------------------------------------------------
+<br>
+
+<div>
+👨‍💻Gabriel Soares <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Análises de risco <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Cálculos e regras de processamento dos dados de saúde <br>
+</div>
+
+<br>
+
+<div>
+👨‍💻 Jefferson Gomes <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Pesquisa científica por meio de artigos no PubMed, em sociedades médicas científicas brasileiras, como a [Sociedade Brasileira de Endocrinologia e Metabologia](https://www.endocrino.org.br/) e a [Sociedade Brasileira de Cardiologia](https://www.portal.cardiol.br/), além de outras fontes complementares <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Valores de referências para análise exames laboratoriais, extraídas do site de [patologia clínica do HC de São Paulo - SP](https://patologiaclinica.hc.fm.usp.br/lista-manual-exames) <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Colaboração no frontend, com destaque para a página de referências científicas.
+</div>
+
+<br>
+
+<div>
+👩‍💻Natalia Lugao <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Construção visual (front-end) <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Experiência do usuário (UX). <br>
+</div>
+
+<br>
+
+<div>
+👩‍💻Sophia Coelho <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Desenvolvimento dos gráficos interativos e visualização de dados de saúde. <br>
+</div>
+
 
 O projeto foi desenvolvido em equipe no contexto acadêmico da FIAP, com
 parceria da THM Estatística e orientação de mentores.
+
+---
 
 ⬆️ [Voltar ao índice](#indice)
 
@@ -511,3 +570,7 @@ parceria da THM Estatística e orientação de mentores.
 -   [Recharts](https://recharts.org/)
 -   [Bootstrap](https://getbootstrap.com/)
 -   [MongoDB](https://www.mongodb.com/)
+
+<br>
+
+⬆️ [Voltar ao índice](#indice)
