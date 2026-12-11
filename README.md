@@ -12,6 +12,7 @@
 </div>
 
 
+<a id="indice"></a>
 
 ## 📑 Índice
 
@@ -40,6 +41,7 @@
 
 O **Juicers** foi desenvolvido como projeto acadêmico da FIAP, no contexto de um desafio voltado à criação de uma solução digital para uma questão real de saúde. A proposta aborda a redução de danos para pessoas que fazem uso de esteroides anabolizantes, com foco na organização de informações e no acompanhamento de indicadores laboratoriais. O projeto contou com parceria da **THM Estatística** e orientação de mentores durante seu desenvolvimento.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="objetivo-do-projeto"></a>
 ## 🎯 Objetivo do projeto
@@ -47,6 +49,7 @@ O **Juicers** foi desenvolvido como projeto acadêmico da FIAP, no contexto de u
 Desenvolver uma aplicação web que reúna informações relevantes para o acompanhamento de saúde, permitindo que o usuário visualize indicadores laboratoriais, acompanhe sua evolução ao longo do tempo e compreenda alertas associados a diferentes sistemas orgânicos.
 A plataforma foi concebida como ferramenta de apoio à organização e à compreensão de dados, sem substituir o acompanhamento de profissionais de saúde.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="sobre-o-juicers"></a>
 ## 🌍 Sobre o Juicers
@@ -64,6 +67,7 @@ A proposta combina:
 -   🧮 **Simulador de compostos:** experiência demonstrativa para explorar possíveis efeitos e riscos.
 -   ♿ **Acessibilidade:** recursos de acessibilidade e leitura de conteúdo por áudio.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="problema"></a>
 ## 🚨 Problema
@@ -72,8 +76,9 @@ O uso de esteroides anabolizantes pode envolver riscos à saúde, enquanto a int
 Quando resultados de exames ficam dispersos, torna-se mais difícil visualizar tendências, manter um histórico organizado e identificar quais informações precisam ser discutidas com um profissional de saúde.
 O Juicers busca tornar esses dados mais acessíveis e compreensíveis por meio de uma experiência digital centralizada.
 
+⬆️ [Voltar ao índice](#indice)
 
-<a id="solução-proposta"></a>`{=html} 
+<a id="solução-proposta"></a>
 ## 💡 Solução proposta
 
 O Juicers reúne dados de conta, informações de saúde e exames em uma plataforma com acesso autenticado. Os indicadores são apresentados em painéis e gráficos, enquanto alertas e classificações ajudam o usuário a organizar informações que podem precisar de acompanhamento.
@@ -88,6 +93,7 @@ O Juicers reúne dados de conta, informações de saúde e exames em uma platafo
 
 A aplicação também oferece importação de exames em PDF, desde que os arquivos atendam aos critérios de validação implementados.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="funcionalidades"></a>
 ## 🧩 Funcionalidades
@@ -137,6 +143,7 @@ PDFs digitalizados sem texto extraível não são aceitos pelo fluxo de importa�
 -   Login Google para pacientes, quando configurado.
 -   Fluxos específicos de validação para contas médicas.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="impacto-e-responsabilidade"></a>
 ## 📈 Impacto e responsabilidade
@@ -157,6 +164,7 @@ A proposta é apoiar a organização e a conscientização sobre informações r
 > configuradas na plataforma e não substituem diagnóstico, orientação
 > médica ou avaliação clínica individual.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="tecnologias-utilizadas"></a>
 ## 💻 Tecnologias utilizadas
@@ -218,6 +226,8 @@ A proposta é apoiar a organização e a conscientização sobre informações r
 
 ------------------------------------------------------------------------
 
+⬆️ [Voltar ao índice](#indice)
+
 <a id="fluxo-de-navegação"></a>
 ## 🗺️ Fluxo de navegação
 
@@ -243,6 +253,7 @@ A proposta é apoiar a organização e a conscientização sobre informações r
 
 Os componentes de acessibilidade são montados globalmente no `App.jsx` e ficam disponíveis nas rotas da aplicação.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="arquitetura-do-projeto"></a>
 ## 📂 Arquitetura do projeto
@@ -280,7 +291,7 @@ src/
 
 O backend fica na pasta `backend/`. A aplicação também publica a API por meio de `api/index.js` no deploy da Vercel.
 
-
+⬆️ [Voltar ao índice](#indice)
 
 <a id="segurança-e-persistência"></a>
 ## 🔐 Segurança e persistência
@@ -299,6 +310,7 @@ Outros cuidados implementados:
 
 A aplicação requer configuração segura das variáveis de ambiente. Em produção, utilize HTTPS e mantenha segredos exclusivamente no backend.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="como-executar-localmente"></a>
 ## 🚀 Como executar localmente
@@ -362,6 +374,7 @@ http://localhost:5173
 
 O Vite encaminha as requisições de `/api` para o backend local, conforme a configuração do projeto.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="configuração-do-ambiente"></a>
 ## ⚙️Configuração do ambiente
@@ -408,6 +421,7 @@ habilitado.
 
 Depois de adicionar ou alterar variáveis de ambiente, faça um novo deploy.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="verificações-e-testes"></a>
 ## 🧪 Verificações e testes
@@ -428,6 +442,8 @@ Para gerar o build de produção do frontend:
 npm run build
 ```
 
+⬆️ [Voltar ao índice](#indice)
+
 <a id="integração-com-o-cfm"></a>
 ## 🩺 Integração com o CFM
 
@@ -441,6 +457,7 @@ Para apresentações locais, existe uma opção de demonstração restrita a con
 Não utilize esse modo como verificação real de credenciais médicas nem o habilite inadvertidamente em produção.
 A integração oficial exige que a própria pessoa jurídica usuária solicite acesso ao Web Service e obtenha uma chave válida diretamente com o CFM.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="limitações-e-cuidados"></a>
 ## ⚠️ Limitações e cuidados
@@ -451,6 +468,7 @@ A integração oficial exige que a própria pessoa jurídica usuária solicite a
 -   O cluster MongoDB Atlas Free mencionado na documentação não possuía backup automático ativo na conferência de 14/10/2026. Essa condição deve ser verificada antes de depender do ambiente para operação contínua.
 -   O uso em produção requer revisão das variáveis de ambiente, HTTPS, permissões, capacidade de armazenamento e política de backup.
 
+⬆️ [Voltar ao índice](#indice)
 
 <a id="equipe"></a>
 ## 👥 Equipe
@@ -484,7 +502,7 @@ A integração oficial exige que a própria pessoa jurídica usuária solicite a
 O projeto foi desenvolvido em equipe no contexto acadêmico da FIAP, com
 parceria da THM Estatística e orientação de mentores.
 
-
+⬆️ [Voltar ao índice](#indice)
 
 <a id="referências"></a>
 ## 📚 Referências
