@@ -530,8 +530,10 @@ A integração oficial exige que a própria pessoa jurídica usuária solicite a
 
 <div>
 👨‍💻 Jefferson Gomes <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Pesquisa científica por meio de artigos no PubMed, em sociedades médicas científicas brasileiras, como a [Sociedade Brasileira de Endocrinologia e Metabologia](https://www.endocrino.org.br/) e a [Sociedade Brasileira de Cardiologia](https://www.portal.cardiol.br/), além de outras fontes complementares <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Valores de referências para análise exames laboratoriais, extraídas do site de [patologia clínica do HC de São Paulo - SP](https://patologiaclinica.hc.fm.usp.br/lista-manual-exames) <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Pesquisa científica por meio de artigos no PubMed, em sociedades médicas científicas brasileiras, como a <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp <a href="https://www.endocrino.org.br/">Sociedade Brasileira de Endocrinologia e Metabologia</a> e a <a href="https://www.portal.cardiol.br/">Sociedade Brasileira de Cardiologia</a>, além de outras fontes <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp complementares. <br>
+&nbsp &nbsp &nbsp &nbsp ✅ Valores de referências para análise de exames laboratoriais, extraídas do site de <a href="https://patologiaclinica.hc.fm.usp.br/lista-manual-exames">Patologia Clínica do HC de São Paulo - SP</a>. <br>
 &nbsp &nbsp &nbsp &nbsp ✅ Colaboração no frontend, com destaque para a página de referências científicas.
 </div>
 
@@ -549,10 +551,6 @@ A integração oficial exige que a própria pessoa jurídica usuária solicite a
 👩‍💻Sophia Coelho <br>
 &nbsp &nbsp &nbsp &nbsp ✅ Desenvolvimento dos gráficos interativos e visualização de dados de saúde. <br>
 </div>
-
-
-O projeto foi desenvolvido em equipe no contexto acadêmico da FIAP, com
-parceria da THM Estatística e orientação de mentores.
 
 ---
 
