@@ -513,43 +513,51 @@ A integração oficial exige que a própria pessoa jurídica usuária solicite a
 
 <div>
 👨‍💻André Melo <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Desenvolvimento criativo do projeto <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Criação do vídeo pitch <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Apresentação da proposta.
+  <ul>
+    <li>✅ Desenvolvimento criativo do projeto.</li>
+    <li>✅ Criação do vídeo pitch.</li>
+    <li>✅ Apresentação da proposta.</li>
+  </ul>
 </div>
 
 <br>
 
 <div>
-👨‍💻Gabriel Soares <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Análises de risco <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Cálculos e regras de processamento dos dados de saúde <br>
+👨‍💻Gabriel Soares <br>  
+  <ul>
+    <li>✅ Análises de risco.</li>
+    <li>✅ Cálculos e regras de processamento dos dados de saúde.</li>
+  </ul>
 </div>
 
 <br>
 
 <div>
 👨‍💻 Jefferson Gomes <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Pesquisa científica por meio de artigos no PubMed, em sociedades médicas científicas brasileiras, como a <br>
-&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp <a href="https://www.endocrino.org.br/">Sociedade Brasileira de Endocrinologia e Metabologia</a> e a <a href="https://www.portal.cardiol.br/">Sociedade Brasileira de Cardiologia</a>, além de outras fontes <br>
-&nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp complementares. <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Valores de referências para análise de exames laboratoriais, extraídas do site de <a href="https://patologiaclinica.hc.fm.usp.br/lista-manual-exames">Patologia Clínica do HC de São Paulo - SP</a>. <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Colaboração no frontend, com destaque para a página de referências científicas.
+  <ul>
+    <li>✅ Pesquisa científica por meio de artigos no PubMed, em sociedades médicas científicas brasileiras, como a <a href="https://www.endocrino.org.br/">Sociedade Brasileira de Endocrinologia e Metabologia</a> e a <a href="https://www.portal.cardiol.br/">Sociedade Brasileira de Cardiologia</a>, além de outras fontes complementares.</li>
+    <li>✅ Valores de referências para análise de exames laboratoriais, extraídas do site de <a href="https://patologiaclinica.hc.fm.usp.br/lista-manual-exames">Patologia Clínica do HC de São Paulo - SP</a>.</li>
+    <li>✅ Colaboração no frontend, com destaque para a página de referências científicas.</li>    
+  </ul>
 </div>
 
 <br>
 
 <div>
 👩‍💻Natalia Lugao <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Construção visual (front-end) <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Experiência do usuário (UX). <br>
+  <ul>
+    <li>✅ Construção visual (front-end).</li>
+    <li>✅ Experiência do usuário (UX).</li>
+  </ul>
 </div>
 
 <br>
 
 <div>
 👩‍💻Sophia Coelho <br>
-&nbsp &nbsp &nbsp &nbsp ✅ Desenvolvimento dos gráficos interativos e visualização de dados de saúde. <br>
+  <ul>
+    <li>✅ Desenvolvimento dos gráficos interativos e visualização de dados de saúde.</li>
+  </ul>
 </div>
 
 ---
